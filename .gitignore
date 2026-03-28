@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env.local
+.env.production
+*.local
+.DS_Store
+.vercel/
+.turbo/
+coverage/
+next-env.d.ts
+*.log
